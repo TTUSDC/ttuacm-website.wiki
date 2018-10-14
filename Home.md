@@ -1,1 +1,1 @@
-Welcome to the ttuacm-backend wiki!
+This is the Wiki for the backend of the ACMTTU Web app on acmttu.org
