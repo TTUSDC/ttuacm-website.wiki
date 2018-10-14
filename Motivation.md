@@ -1,0 +1,1 @@
+We want more people to get involved in ACM and Computer Science. If we were to implement a system that would streamline the process of getting new members caught up with everything going on in ACM, we believe we would see an increase in participation.
