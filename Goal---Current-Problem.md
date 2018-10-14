@@ -1,0 +1,1 @@
+The reason this app exists is so that students are able to come to a central source of updated information. With this app, students are able to see all upcoming events, message our officers and connect with the rest of the organization
