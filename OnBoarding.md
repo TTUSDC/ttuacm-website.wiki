@@ -25,6 +25,8 @@ $ mongod
 $ npm i -g firebase-tools
 ```
 
+# How to Set Up Dev Environment
+
 - Log into Firebase through the CLI
 
 ```
