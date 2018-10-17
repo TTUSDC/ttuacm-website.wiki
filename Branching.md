@@ -8,6 +8,6 @@ feel like it is time to release all of the new features. This branch does not te
 # Making new branches
 We encourage branching by feature or by issue.
 
-If you would like to work on a feature, checkout a new branch from `next` and give it a developer-friendly name like `feature-rsvp-emails`. This could signal developers that it may have something to do with creating a feature to let students rsvp to events through email
+If you would like to work on a **feature**, checkout a new branch from `next` and give it a developer-friendly name like `feature-rsvp-emails`. This could signal developers that it may have something to do with creating a feature to let students rsvp to events through email
 
-If you would like to work on an issue, checkout a new branch from `next` and give it a reference-friendly name like `issue-25`. That way, anyone working on this issue knows exactly what the branch is trying to fix
+If you would like to work on an **issue**, checkout a new branch from `next` and give it a reference-friendly name like `issue-25`. That way, anyone working on this issue knows exactly what the branch is trying to fix
