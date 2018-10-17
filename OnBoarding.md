@@ -40,7 +40,7 @@ $ firebase use --add
 - Configure your environment variables for the service you want to work on
 
 ```
-$ yarn env-config                                                                                                                  
+$ yarn env-config
 Thank You for contributing to ACM!
 
 We will begin by setting up the environment variables
