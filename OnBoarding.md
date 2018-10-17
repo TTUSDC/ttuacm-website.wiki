@@ -41,11 +41,11 @@ $ firebase use --add
 
 ```
 $ yarn env-config                                                                                                                  
-Thank You for contributing to ACM!                                                                                                     
+Thank You for contributing to ACM!
 
-We will begin by setting up the environment variables                                                                                  
-For email username and password, I recommend going to etherial.mail                                                                    
-Skip the clientID and secrets                                                                                                          
+We will begin by setting up the environment variables
+For email username and password, I recommend going to etherial.mail
+Skip the clientID and secrets
 
 What environment would you like to set up? [dev/prod] dev
 What service you you like to configure?  profile
