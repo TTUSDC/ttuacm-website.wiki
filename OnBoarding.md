@@ -48,11 +48,11 @@ For email username and password, I recommend going to etherial.mail
 Skip the clientID and secrets                                                                                                          
 
 What environment would you like to set up? [dev/prod] dev
-What service you you like to configure?  profile                                                                                       
-Setting up variables for profile service                                                                                               
-init: init                                                                                                                             
-firebase functions:config:set profile.init=init                                                                                        
-Saving changes...                                                                                                                      
+What service you you like to configure?  profile
+Setting up variables for profile service
+init: init
+firebase functions:config:set profile.init=init
+Saving changes...
 Would you like to save those settings for local development? [Y/n] Y
 ```
 
