@@ -1,3 +1,1 @@
-We are currently in the process of redoing the infrastructure of the backend. We are currently running Docker Containers on an AWS EC2, using Travis CI and Docker Cloud to automate deployments and continuous integration.
-
-In terms of features, we want to be able take payments through the website so that students can pay their dues online as well.
+The infrastructure has been migrated completely to serverless. We are working on getting old functionality back and reconnecting all of the pieces. Unit Testing and Acceptance testing are lacking and we are missing the API request utility that will be used to connect the services together when needed.
