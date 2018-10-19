@@ -1,5 +1,10 @@
 # Things you need installed
-- Install git and clone the repo
+- Install git and clone the repo + submodules
+
+```
+$ git clone --recurse-submodules https://github.com/TTUSDC/ttuacm-backend
+```
+
 - Node 8 through [nvm](https://github.com/creationix/nvm#installation)
 - Download and use Node 8
 
