@@ -7,7 +7,6 @@
 # In Development
 - Online Payments
 - Profile Page
-- Resumes
 - Realtime messaging
 
 # List of Services
