@@ -2,7 +2,7 @@
 - Install git and clone the repo + submodules
 
 ```
-$ git clone --recurse-submodules https://github.com/TTUSDC/ttuacm-backend
+$ git clone --recurse https://github.com/TTUSDC/ttuacm-backend
 ```
 
 - Node 8 through [nvm](https://github.com/creationix/nvm#installation)
