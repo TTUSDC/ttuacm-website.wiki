@@ -5,7 +5,7 @@
 $ git clone --recurse https://github.com/TTUSDC/ttuacm-backend
 ```
 
-- Node 8 through [nvm](https://github.com/creationix/nvm#installation)
+- Node 8 through [nvm](https://github.com/creationix/nvm#installation). Windows users go [here](https://github.com/coreybutler/nvm-windows/releases) and install `nvm-setup.zip`
 - Download and use Node 8
 
 ```
