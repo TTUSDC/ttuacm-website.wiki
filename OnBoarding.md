@@ -63,10 +63,11 @@ Saving changes...
 Would you like to save those settings for local development? [Y/n] Y
 ```
 
-- Repeat that for all services
+- **Repeat that for all services**
 
 - For Auth, put in whatever string in the client secrets and whatever
 - For Email, go to [ethereal.email](https://ethereal.email/) and make a fake email account
+
 
 ```
 $ yarn serve
