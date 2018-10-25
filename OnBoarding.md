@@ -74,11 +74,6 @@ Would you like to save those settings for local development? [Y/n] Y
   - protocol = `http`
   - host = `localhost:5000/<Your Project Name>/us-central1`
 
-Windows have an extra step. Once you are done setting up your environment, you need to run...
-```
-$ firebase functions:config:get > .runtimeconfig.json
-```
-
 ```
 $ yarn serve
 ```
