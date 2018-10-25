@@ -43,7 +43,11 @@ $ firebase login
 ```
 $ firebase use --add
 ```
+- Grab Web API Key from Firebase Project
 
+```
+$ firebase function:config:set secret.password=<Web API Key>
+```
 - Configure your environment variables for the service you want to work on
 
 ```
