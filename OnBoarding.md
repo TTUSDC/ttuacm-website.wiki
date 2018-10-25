@@ -66,8 +66,18 @@ Would you like to save those settings for local development? [Y/n] Y
 - **Repeat that for all services**
 
 - For Auth, put in whatever string in the client secrets and whatever
+  - db = `mongodb://localhost:27017/development`
 - For Email, go to [ethereal.email](https://ethereal.email/) and make a fake email account
+- For Profile input anything for init
+- For Team input anything for init
+- You have to do a `yarn env-config` for `connections` as well
+  - protocol = `http`
+  - host = `localhost:5000/<Your Project Name>/us-central1`
 
+Windows have an extra step. Once you are done setting up your environment, you need to run...
+```
+$ firebase functions:config:get > .runtimeconfig.json
+```
 
 ```
 $ yarn serve
