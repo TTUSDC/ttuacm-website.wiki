@@ -40,9 +40,12 @@ $ firebase use --add
 ```
 
 - Fix up environment variables by running `scripts/env.py`
+```
+$ python{3} scripts/env.py
+```
 
 ```
-$ yarn serve
+$ yarn serve:{client|api}
 ```
 
 - Checkout and start coding!
