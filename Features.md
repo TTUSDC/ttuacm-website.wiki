@@ -1,17 +1,12 @@
-# In Production
-- Emailing
-- Login/Registration with Email or 0Auth2
-- Google Calendar integration for events
-- Google Contacts integration for SDC
+# Production
+Nothing so far
+
+# Staging
+Nothing so far after the API rewrite
 
 # In Development
-- Online Payments
-- Profile Page
-- Realtime messaging
-
-# List of Services
-- Authorization
-- Events
-- Email (Notification)
-- Contacts
-- Profile
+- Authentication
+- Emailing feature
+- Viewing of officers
+- Viewing of Events
+- Signing up for Software Development Groups
