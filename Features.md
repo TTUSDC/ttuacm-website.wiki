@@ -8,3 +8,4 @@
 # Staging
 
 # In Development
+- Design of everything
