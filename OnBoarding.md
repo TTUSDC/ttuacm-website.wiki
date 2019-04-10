@@ -56,7 +56,7 @@ $ firebase functions:config:get > .runtimeconfig.json
 ```
 
 # Secret Files: You need these if you are planning on running the API
-- [`service_account.json`](https://console.cloud.google.com/projectselector2/iam-admin/serviceaccounts)
+- [`service_account.json`](https://console.cloud.google.com/projectselector2/iam-admin/serviceaccounts) - You need this so that you can access Google APIs from your dev machine
 - `src/client/firebase_config.json` - This can be found in the Settings section of your firebase console
-- `src/api/oauth/credentials.json` - Ask Miggy for this
-- `src/api/oauth/token.json` - Ask Miggy for this
+- `src/api/oauth/credentials.json` - Ask Miggy for this (Google Drive)
+- `src/api/oauth/token.json` - Ask Miggy for this (Google Drive)
