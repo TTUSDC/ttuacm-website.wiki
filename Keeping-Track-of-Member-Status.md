@@ -18,7 +18,6 @@ As officers of ACM, we want to be able to grab data from the database and show o
   - All paying members
   - All non-paying members
   - Officers
-- Make sure to check whether or not the TTU domain will actually let you send mass emails to it from a non-ttu domain email. We have had troubles sending out mass emails due to Gmails limit of 500. That was a while ago. Make sure to cover your edge cases. We will be sending mass emails twice a week
 
 > "I need to remind non-paying members to pay their dues"
 
