@@ -25,5 +25,5 @@ As officers of ACM, we want to be able to grab data from the database and show o
 
 > "I need to tell all the members about our General Meetings"
 
-- Need to implement a VERY secure authentication system. Only officers should be able to use it and once they are no longer officers, they need to be unauthenticated. May want to checkout [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en_US)
+- Use permission directly changed from inside Firestore to give Admin Permissions
 > "We have a new treasurer and we need to get him up to speed with the Control Panel"
