@@ -7,7 +7,7 @@ As officers of ACM, we want to be able to grab data from the database and show o
 - Need to reset the status of all paying members of ACM. That way we can reset every sem/year and keep track of who has paid
 > "We just started Fall 2020, we need to reset the database so we can collect dues again"
 
-- Hold statistics for the amount of people who have paid dues in any semester
+- Hold statistics for the amount of people who have paid dues in any semester and have them be exportable into CSV
 > "Show me the people paid dues in Spring 2019 and Fall 2017"
 
 - Should be able to set the paid status of a student to either false or true
