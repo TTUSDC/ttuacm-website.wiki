@@ -1,7 +1,7 @@
 As officers of ACM, we want to be able to grab data from the database and show officers what's up with their organization. This has been a weak point in ACM. We have never been able to effectively keep track of the students that have paid, whether or not they are graduated or whatever.
 
 # Requirements
-- Need to be able to see all paying members of ACM
+- Need to be able to see all members (those who have paid) of ACM
 > "Show me all the members that have paid this semester"
 
 - Need to reset the status of all paying members of ACM. That way we can reset every sem/year and keep track of who has paid
