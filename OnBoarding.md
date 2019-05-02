@@ -17,7 +17,6 @@ $ nvm use 8
 $ npm i -g yarn
 ```
 
-- Connect to a mongodb instance. Take a look at mLab
 - Create a Firebase Account and project. Call it whatever.
 - Install the Firebase CLI
 
